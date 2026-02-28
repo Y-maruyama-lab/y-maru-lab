@@ -1,0 +1,29 @@
+# 実行出力ファイル
+output/
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# 仮想環境
+.venv/
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 一時ファイル
+*.tmp
+*.bak
